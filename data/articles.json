@@ -1,28 +1,29 @@
 {
     "publicationName": "The Isle Journal",
     "edition": "EVRIMA #1",
+    "lastVerifiedAt": "18/03/2026",
     "articles": [
         {
             "_comment": "",
             "id": 1,
-            "title": "Patch 0.16 de Evrima chega com foco em estabilidade",
+            "title": "Patchs de Evrima consolidados até 18/03/2026",
             "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80",
-            "content1": "A nova atualização de Evrima traz uma rodada completa de correções para servidores cheios, com melhoria no desempenho geral durante picos de jogadores e redução de travamentos em áreas de floresta densa.",
-            "content2": "Entre os pontos mais discutidos pela comunidade estão os ajustes de hitbox em confrontos corpo a corpo e melhorias no áudio direcional, facilitando a leitura de aproximações e emboscadas durante a noite.",
-            "content3": "<em>Com este patch, a equipe reforça a prioridade em entregar uma base mais estável para os próximos ciclos de conteúdo antes da próxima criatura jogável.</em>",
-            "imageLegend": "Patch mais recente melhora performance e combate em Evrima"
+            "content1": "Nossa redação revisou os patch notes publicados para Evrima e consolidou os principais ajustes reportados até 18/03/2026, com foco em estabilidade de servidores, correções de colisão e consistência de combate.",
+            "content2": "Também destacamos mudanças recorrentes em áudio direcional, comportamento de movimentação e refinamentos de balanceamento para reduzir discrepâncias entre espécies em confrontos diretos.",
+            "content3": "<em>Levantamento editorial atualizado até 18/03/2026 para facilitar comparação entre ciclos de update e impacto no jogo.</em>",
+            "imageLegend": "Resumo de patchs revisado e atualizado até 18/03/2026"
         },
         {
             "_comment": "",
             "id": 2,
-            "title": "Notas de patch: combate e sangramento rebalanceados",
+            "title": "Notas de patch revisadas até 18/03/2026",
             "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-            "content": "As notas completas destacam redução de dano em mordidas frontais de algumas espécies, revisão da velocidade de recuperação após queda e novos limites para sangramento acumulado. A equipe também corrigiu inconsistências no registro de dano em terrenos inclinados, um problema frequentemente citado em PvP."
+            "content": "As notas compiladas até 18/03/2026 apontam ajustes de dano, revisão de recuperação após impacto, mudanças de sangramento e correções de registro em terrenos inclinados, temas que seguem entre os mais relevantes para PvP."
         },
         {
             "_comment": "",
             "id": 3,
-            "title": "Devblog detalha roadmap do ciclo Gateway",
+            "title": "Devblogs consolidados até 18/03/2026",
             "imageUrl": "https://images.unsplash.com/photo-1501706362039-c6e13d8890d4?auto=format&fit=crop&w=1200&q=80"
         },
         {
@@ -36,8 +37,8 @@
         {
             "_comment": "",
             "id": 5,
-            "title": "Resumo rápido do devblog da semana",
-            "content": "O devblog trouxe prévias de animações, melhorias em pathing de IA e novos objetivos para progressão de espécies. A equipe também confirmou foco em correções de rede no curto prazo antes de ampliar o roster jogável.",
+            "title": "Resumo de devblogs atualizado até 18/03/2026",
+            "content": "O compilado de devblogs atualizado até 18/03/2026 reúne prévias de animações, melhorias de IA e prioridades de rede divulgadas pela equipe para os próximos ciclos de desenvolvimento.",
             "imageUrl": "https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80"
         }
     ]

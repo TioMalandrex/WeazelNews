@@ -13,13 +13,13 @@ app.use(express.static(__dirname + '/src'));
 // Lê o arquivo de dados JSON
 const jsonData = fs.readFileSync('./data/articles.json', 'utf8');
 const data = JSON.parse(jsonData);
-const { articles, edition, publicationName } = data; // A estrutura JSON possui os dados exibidos na página principal
+const { articles, edition, publicationName, lastVerifiedAt } = data; // A estrutura JSON possui os dados exibidos na página principal
 
 // Define rotas e middlewares
 // Rota de exemplo
 app.get('/', (req, res) => {
     const desiredArticleId = 1; // Substitua 1 pelo ID do artigo desejado
-    res.render('index', { articles: articles, desiredArticleId: desiredArticleId, edition: edition, publicationName: publicationName });
+    res.render('index', { articles: articles, desiredArticleId: desiredArticleId, edition: edition, publicationName: publicationName, lastVerifiedAt: lastVerifiedAt });
 });
 
 // Inicia o servidor
