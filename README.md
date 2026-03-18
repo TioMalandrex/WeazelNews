@@ -46,4 +46,4 @@ As imagens usadas neste projeto foram geradas com IA e pertencem ao proprietári
 Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ## Prévia:
-![Prévia do Weazel News](src/images/reporters.svg)
+![Prévia do Weazel News](https://images.unsplash.com/photo-1495020689067-958852a7765e.jpg?auto=format&fit=crop&w=900&q=80)

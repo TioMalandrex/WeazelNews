@@ -1,12 +1,12 @@
 {
-    "logoUrl": "/NTeNCse.png",
+    "logoUrl": "https://i.imgur.com/NTeNCse.png",
     "edition": "#2",
     "articles": [
         {
             "_comment": "",
             "id": 1,
             "title": "Temporada de Caça em Blaine County!",
-            "imageUrl": "/images/article-1.svg",
+            "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5.jpg?auto=format&fit=crop&w=1200&q=80",
             "content1": "A emoção está no ar em Blaine County enquanto os moradores se preparam para a aguardada abertura da temporada de caça. Neste ano, o Departamento de Vida Selvagem anunciou uma temporada excepcionalmente longa e uma lista ampliada de presas, incluindo cervos, javalis, coiotes e muito mais.",
             "content2": "Para aqueles que não participam da caça, esta temporada oferece uma oportunidade única de aproveitar a beleza natural de Blaine County e apoiar a tradição local. Não caçadores são incentivados a aproveitar trilhas cênicas, passeios de bicicleta e observação da vida selvagem em áreas designadas.",
             "content3": "<em>Lembremos de caçar de forma responsável e respeitosa, mantendo sempre a segurança em mente. Que esta temporada traga boas lembranças e experiências para todos os que participam</em>, disse o Prefeito.",
@@ -16,21 +16,21 @@
             "_comment": "",
             "id": 2,
             "title": "Tensões entre gangues explodem em Chamberlain Hills",
-            "imageUrl": "/images/article-2.svg",
+            "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df.jpg?auto=format&fit=crop&w=1200&q=80",
             "content": "As ruas tranquilas de Chamberlain Hills explodiram em caos durante a noite enquanto tiros ecoavam pelo bairro. Fontes indicam que as tensões entre as gangues rivais, os Ballas e as Famílias, chegaram a um ponto crítico, resultando em um confronto violento que deixou vários feridos e prédios danificados. As autoridades pedem que os moradores permaneçam em suas casas e relatem qualquer atividade suspeita. O Departamento de Polícia de Los Santos aumentou as patrulhas na área para prevenir mais violência."
         },
         {
             "_comment": "",
             "id": 3,
             "title": "50% DE DESCONTO NO RESORT DO CASSINO DIAMOND",
-            "imageUrl": "/images/article-3.svg"
+            "imageUrl": "https://images.unsplash.com/photo-1517232115160-ff93364542dd.jpg?auto=format&fit=crop&w=1200&q=80"
         },
         {
             "_comment": "",
             "id": 4,
             "title": "Avistamento de Homem Voador em Vinewood",
             "content": "Testemunhas afirmam ter visto um homem voando sobre os arranha-céus de Vinewood usando o que pareciam mochilas propulsoras. As autoridades estão investigando o incidente enquanto os moradores especulam sobre a identidade do misterioso 'homem voador'. Foi incrível. <em>Eu estava caminhando pela calçada e de repente vi esse cara voando acima de mim, achei que estava alucinando...</em> - Testemunha Anônima.",
-            "imageUrl": "/images/article-4.svg",
+            "imageUrl": "https://images.unsplash.com/photo-1508615070457-7baeba4003ab.jpg?auto=format&fit=crop&w=1200&q=80",
             "imageLegend": "Fotografia tirada por uma testemunha anônima."
         },
         {
@@ -38,7 +38,7 @@
             "id": 5,
             "title": "Helicóptero desaparecido no Monte Chiliad",
             "content": "Autoridades relatam o misterioso desaparecimento de um helicóptero privado que sobrevoava o Monte Chiliad. Embora uma equipe de busca e resgate tenha sido mobilizada, não foram encontrados vestígios da aeronave nem de seus ocupantes.",
-            "imageUrl": "/images/article-5.svg"
+            "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b.jpg?auto=format&fit=crop&w=1200&q=80"
         }
     ]
 }

@@ -17,7 +17,7 @@ body {
   background: var(--preview-bg);
   font-family: var(--font);
   color: var(--black);
-  background: url(/images/paper-texture.svg)
+  background: url(https://images.unsplash.com/photo-1528458965990-428deab6ba71.jpg?auto=format&fit=crop&w=1200&q=80)
     repeat;
   padding: 4rem 2rem;
   line-height: 1.3;
