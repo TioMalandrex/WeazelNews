@@ -6,7 +6,7 @@
             "_comment": "",
             "id": 1,
             "title": "Patch 0.16 de Evrima chega com foco em estabilidade",
-            "imageUrl": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80",
+            "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80",
             "content1": "A nova atualização de Evrima traz uma rodada completa de correções para servidores cheios, com melhoria no desempenho geral durante picos de jogadores e redução de travamentos em áreas de floresta densa.",
             "content2": "Entre os pontos mais discutidos pela comunidade estão os ajustes de hitbox em confrontos corpo a corpo e melhorias no áudio direcional, facilitando a leitura de aproximações e emboscadas durante a noite.",
             "content3": "<em>Com este patch, a equipe reforça a prioridade em entregar uma base mais estável para os próximos ciclos de conteúdo antes da próxima criatura jogável.</em>",
@@ -23,7 +23,7 @@
             "_comment": "",
             "id": 3,
             "title": "Devblog detalha roadmap do ciclo Gateway",
-            "imageUrl": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
+            "imageUrl": "https://images.unsplash.com/photo-1501706362039-c6e13d8890d4?auto=format&fit=crop&w=1200&q=80"
         },
         {
             "_comment": "",
@@ -38,7 +38,7 @@
             "id": 5,
             "title": "Resumo rápido do devblog da semana",
             "content": "O devblog trouxe prévias de animações, melhorias em pathing de IA e novos objetivos para progressão de espécies. A equipe também confirmou foco em correções de rede no curto prazo antes de ampliar o roster jogável.",
-            "imageUrl": "https://images.unsplash.com/photo-1517242027094-631f8c218a0f?auto=format&fit=crop&w=1200&q=80"
+            "imageUrl": "https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80"
         }
     ]
 }
