@@ -50,10 +50,11 @@ h1 {
 .main__logo {
   grid-column: 3; /* Posiciona o logo como o terceiro item no grid */
   display: flex; /* Usa flexbox para centralização */
+  flex-direction: column;
   justify-content: center; /* Centraliza horizontalmente */
   align-items: center; /* Centraliza verticalmente */
   margin-bottom: 2rem; /* Adiciona margem para separar de outros elementos */
-  height: 50px; /* Ajusta a altura do contêiner do logo */
+  height: auto; /* Ajusta a altura do contêiner do logo */
 }
 
 .main__logo img {
