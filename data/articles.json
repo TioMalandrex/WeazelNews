@@ -6,19 +6,19 @@
         {
             "_comment": "",
             "id": 1,
-            "title": "Patchs de Evrima consolidados até 18/03/2026",
+            "title": "Patches de Evrima consolidados até 18/03/2026",
             "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80",
-            "content1": "Nossa redação revisou os patch notes publicados para Evrima e consolidou os principais ajustes reportados até 18/03/2026, com foco em estabilidade de servidores, correções de colisão e consistência de combate.",
-            "content2": "Também destacamos mudanças recorrentes em áudio direcional, comportamento de movimentação e refinamentos de balanceamento para reduzir discrepâncias entre espécies em confrontos diretos.",
-            "content3": "<em>Levantamento editorial atualizado até 18/03/2026 para facilitar comparação entre ciclos de update e impacto no jogo.</em>",
-            "imageLegend": "Resumo de patchs revisado e atualizado até 18/03/2026"
+            "content1": "Após revisão dos patch notes de Evrima, a redação consolidou as alterações oficialmente publicadas até 18/03/2026, com ênfase em estabilidade de servidores, correções de colisão e consistência de combate.",
+            "content2": "A cobertura também reúne mudanças recorrentes em áudio direcional, movimentação e balanceamento entre espécies, priorizando efeitos práticos para partidas em servidores oficiais.",
+            "content3": "<em>Levantamento editorial atualizado em 18/03/2026 para apoiar comparação entre versões e avaliação de impacto no meta de jogo.</em>",
+            "imageLegend": "Resumo editorial de patches atualizado até 18/03/2026"
         },
         {
             "_comment": "",
             "id": 2,
             "title": "Notas de patch revisadas até 18/03/2026",
             "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-            "content": "As notas compiladas até 18/03/2026 apontam ajustes de dano, revisão de recuperação após impacto, mudanças de sangramento e correções de registro em terrenos inclinados, temas que seguem entre os mais relevantes para PvP."
+            "content": "As notas compiladas até 18/03/2026 registram ajustes de dano, revisão de recuperação após impacto, mudanças de sangramento e correções de registro em terrenos inclinados — pontos de maior relevância para o cenário PvP."
         },
         {
             "_comment": "",
@@ -37,8 +37,8 @@
         {
             "_comment": "",
             "id": 5,
-            "title": "Resumo de devblogs atualizado até 18/03/2026",
-            "content": "O compilado de devblogs atualizado até 18/03/2026 reúne prévias de animações, melhorias de IA e prioridades de rede divulgadas pela equipe para os próximos ciclos de desenvolvimento.",
+            "title": "Panorama de devblogs atualizado até 18/03/2026",
+            "content": "O panorama de devblogs atualizado até 18/03/2026 reúne prévias de animações, melhorias de IA e prioridades de rede comunicadas pela equipe para os próximos ciclos de desenvolvimento.",
             "imageUrl": "https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80"
         }
     ]
