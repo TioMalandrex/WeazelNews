@@ -1,4 +1,4 @@
-![Logo do Weazel News](src/NTeNCse.png)
+![Logo do Weazel News](https://i.imgur.com/NTeNCse.png)
 
 # Weazel News Interativo para Servidor RP de FiveM
 
