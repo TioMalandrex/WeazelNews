@@ -42,4 +42,4 @@ As imagens usadas neste projeto foram geradas com IA e pertencem ao proprietári
 Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ## Preview:
-![The Isle Journal Preview](https://i.imgur.com/OebYhD7.png)
+![The Isle Journal Preview](https://github.com/user-attachments/assets/590c780d-8db9-43ce-b3ae-82b2abe287fe)
