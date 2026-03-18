@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Helicóptero desaparecido no Monte Chiliad">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4d5f72"/><stop offset="100%" stop-color="#1a202c"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Manada de dinossauros em planície de Evrima">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5b6f4a"/><stop offset="100%" stop-color="#24301d"/></linearGradient></defs>
   <rect width="900" height="900" fill="url(#g)"/>
-  <text x="50" y="430" fill="#f0f6ff" font-size="56" font-family="Arial, sans-serif">Helicóptero desaparecido</text>
+  <text x="70" y="320" fill="#f3ffe9" font-size="140" font-family="Arial, sans-serif">🦕</text>
+  <text x="50" y="470" fill="#f3ffe9" font-size="56" font-family="Arial, sans-serif">Manadas em movimento</text>
 </svg>

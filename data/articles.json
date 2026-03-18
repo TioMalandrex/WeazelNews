@@ -7,7 +7,7 @@
             "_comment": "",
             "id": 1,
             "title": "Patches de Evrima consolidados até 18/03/2026",
-            "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80",
+            "imageUrl": "/images/article-1.svg",
             "content1": "Após revisão dos patch notes de Evrima, a redação consolidou as alterações oficialmente publicadas até 18/03/2026, com ênfase em estabilidade de servidores, correções de colisão e consistência de combate.",
             "content2": "A cobertura também reúne mudanças recorrentes em áudio direcional, movimentação e balanceamento entre espécies, priorizando efeitos práticos para partidas em servidores oficiais.",
             "content3": "<em>Levantamento editorial atualizado em 18/03/2026 para apoiar comparação entre versões e avaliação de impacto no meta de jogo.</em>",
@@ -17,21 +17,21 @@
             "_comment": "",
             "id": 2,
             "title": "Notas de patch revisadas até 18/03/2026",
-            "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+            "imageUrl": "/images/article-2.svg",
             "content": "As notas compiladas até 18/03/2026 registram ajustes de dano, revisão de recuperação após impacto, mudanças de sangramento e correções de registro em terrenos inclinados — pontos de maior relevância para o cenário PvP."
         },
         {
             "_comment": "",
             "id": 3,
             "title": "Devblogs consolidados até 18/03/2026",
-            "imageUrl": "https://images.unsplash.com/photo-1501706362039-c6e13d8890d4?auto=format&fit=crop&w=1200&q=80"
+            "imageUrl": "/images/article-3.svg"
         },
         {
             "_comment": "",
             "id": 4,
             "title": "Análise: impacto das mudanças no sistema de fome",
             "content": "Com as alterações recentes, jogadores carnívoros terão menos janelas de segurança em rotações longas, enquanto herbívoros recebem incentivos para migrar entre pontos de alimentação. A expectativa é aumentar encontros orgânicos entre espécies e reduzir tempos mortos em mapas lotados.",
-            "imageUrl": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1200&q=80",
+            "imageUrl": "/images/article-4.svg",
             "imageLegend": "A nova economia de recursos muda o ritmo de sobrevivência."
         },
         {
@@ -39,7 +39,7 @@
             "id": 5,
             "title": "Panorama de devblogs atualizado até 18/03/2026",
             "content": "O panorama de devblogs atualizado até 18/03/2026 reúne prévias de animações, melhorias de IA e prioridades de rede comunicadas pela equipe para os próximos ciclos de desenvolvimento.",
-            "imageUrl": "https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80"
+            "imageUrl": "/images/article-5.svg"
         }
     ]
 }

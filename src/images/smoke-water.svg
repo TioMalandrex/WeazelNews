@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Anúncio Smoke on the Water">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#496641"/><stop offset="100%" stop-color="#1c2817"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Devblog de criaturas de Evrima">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4a5f33"/><stop offset="100%" stop-color="#1f2917"/></linearGradient></defs>
   <rect width="900" height="900" fill="url(#g)"/>
-  <text x="50" y="460" fill="#e9ffe8" font-size="52" font-family="Arial, sans-serif">Smoke on the Water</text>
+  <text x="80" y="340" fill="#f2ffe8" font-size="140" font-family="Arial, sans-serif">🦖</text>
+  <text x="50" y="500" fill="#f2ffe8" font-size="54" font-family="Arial, sans-serif">Devblog de criaturas</text>
 </svg>

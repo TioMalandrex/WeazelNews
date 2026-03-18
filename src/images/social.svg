@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Recrutamento da LSDP">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#253748"/><stop offset="100%" stop-color="#0c1621"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Comunidade de sobreviventes de Evrima">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#24493a"/><stop offset="100%" stop-color="#0e1f18"/></linearGradient></defs>
   <rect width="1200" height="700" fill="url(#g)"/>
-  <text x="70" y="360" fill="#f2f7fb" font-size="68" font-family="Arial, sans-serif">Junte-se à LSDP</text>
+  <text x="90" y="300" fill="#ecfff5" font-size="120" font-family="Arial, sans-serif">🦖 🦕</text>
+  <text x="70" y="420" fill="#ecfff5" font-size="64" font-family="Arial, sans-serif">Comunidade Evrima</text>
 </svg>
