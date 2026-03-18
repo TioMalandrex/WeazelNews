@@ -20,13 +20,13 @@ const getMonthName = (monthIndex) => {
 
 const getDayName = (dayIndex) => {
   const days = [
-    "DOMINGO",
-    "SEGUNDA",
-    "TERÇA",
-    "QUARTA",
-    "QUINTA",
-    "SEXTA",
-    "SÁBADO",
+    "DOM",
+    "SEG",
+    "TER",
+    "QUA",
+    "QUI",
+    "SEX",
+    "SÁB",
   ];
   return days[dayIndex];
 };
