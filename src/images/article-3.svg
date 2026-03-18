@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" role="img" aria-label="Promoção no Resort do Cassino Diamond">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#432d7a"/><stop offset="100%" stop-color="#1b133a"/></linearGradient></defs>
+  <rect width="600" height="1000" fill="url(#g)"/>
+  <text x="60" y="440" fill="#f5ecff" font-size="92" font-family="Arial, sans-serif">50%</text>
+  <text x="60" y="540" fill="#f5ecff" font-size="54" font-family="Arial, sans-serif">Desconto Diamond</text>
+</svg>

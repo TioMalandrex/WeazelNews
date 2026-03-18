@@ -17,7 +17,7 @@ body {
   background: var(--preview-bg);
   font-family: var(--font);
   color: var(--black);
-  background: url(https://s3-us-west-2.amazonaws.com/s.cdpn.io/567707/paper_fibers.png)
+  background: url(/images/paper-texture.svg)
     repeat;
   padding: 4rem 2rem;
   line-height: 1.3;

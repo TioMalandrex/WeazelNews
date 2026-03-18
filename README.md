@@ -1,4 +1,4 @@
-![Logo do Weazel News](https://static.wikia.nocookie.net/sanpedia/images/2/2d/WEAZEL_NEWS_Logo.png/revision/latest?cb=20230130041135&path-prefix=fr)
+![Logo do Weazel News](src/NTeNCse.png)
 
 # Weazel News Interativo para Servidor RP de FiveM
 
@@ -46,4 +46,4 @@ As imagens usadas neste projeto foram geradas com IA e pertencem ao proprietári
 Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ## Prévia:
-![Prévia do Weazel News](https://i.imgur.com/OebYhD7.png)
+![Prévia do Weazel News](src/images/reporters.svg)
