@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weazel News</title>
+    <title><%= publicationName %></title>
     <link
       href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Playfair+Display+SC:wght@900&family=Playfair+Display:ital,wght@0,800;1,800&family=Manrope:wght@800&display=swap"
       rel="stylesheet"
@@ -19,13 +19,14 @@
       <main>
         <% const article = articles.find(article => article.id === desiredArticleId); %>
         <div class="main__logo">
-          <img src="<%= logoUrl %>" alt="Logo principal" />
+          <h1><%= publicationName %></h1>
         </div>
         <aside>
           <div>
             <div class="issue">Edição  <%- edition %></div>
             <div class="class-date"><span id="class-date"></span></div>
-            <div class="edition">Trazendo as <b>VERDADEIRAS</b> notícias</div>
+            <div class="class-date">Conteúdo verificado até <b><%= lastVerifiedAt %></b></div>
+            <div class="edition">Atualizações, patch notes e devblogs de <b>EVRIMA</b></div>
           </div>
         </aside>
         <h2 class="title--large main-title">
@@ -76,24 +77,21 @@
               src="<%= articles[2].imageUrl %>"
             /></div></a
         ><a class="item-with-image pasta with-border" href="javascript:void(0)">
-          <h4>Vacas escapam da fazenda</h4>
+          <h4>Guia editorial para leitura de patch notes</h4>
           <p>
-            Um rebanho de vacas escapou de uma fazenda próxima e decidiu fazer uma
-            visita espontânea ao campo de golfe local. Os golfistas ficaram
-            surpresos ao ver as vacas pastando pacificamente no gramado verde
-            enquanto tentavam jogar.
+            Priorize os tópicos de estabilidade, balanceamento e correções de
+            exploit. Esse recorte oferece uma leitura mais precisa do impacto da
+            atualização sobre PvP, progressão e experiência em servidores oficiais.
           </p></a
         ><a
           class="item-with-image magazine with-border"
           href="javascript:void(0)"
         >
-          <h4>Torneio de barcos no Lago Zancudo</h4>
+          <h4>Calendário editorial: updates e hotfixes</h4>
           <p>
-            Entusiastas da velocidade aquática se reuniram no Lago Zancudo
-            para participar de um emocionante torneio de corrida de barcos. Os
-            competidores demonstraram suas habilidades navegando em alta velocidade
-            por águas turbulentas, enquanto os espectadores torciam da
-            margem.
+            Publicamos o resumo técnico no dia do lançamento e a análise
+            interpretativa no dia seguinte, com foco em performance, mudanças de
+            meta e efeitos para jogadores solo e grupos.
           </p></a
         ><a class="item-with-image style" href="javascript:void(0)">
           <h4><%- articles[3].title %></h4>
@@ -118,97 +116,83 @@
         ><a class="social" href="javascript:void(0)"
           ><img
             class="social__image"
-              src="https://images.unsplash.com/photo-1557081998-05f784dcfd4c.jpg?auto=format&fit=crop&w=900&q=80"
-          />
-          <div class="social__subtitle">
-            Junte-se à LSDP e sirva Los Santos
-          </div>
-          <div class="social__content">
-            A cidade precisa de heróis comprometidos que estejam dispostos a
-            proteger e servir. Junte-se ao Los Santos Police Department (LSDP) e
-            torne-se um guardião da paz em nossas ruas. Sua comunidade precisa de você!
-            Aliste-se hoje mesmo e faça a diferença.
-          </div></a
-        >
+               src="/images/social.svg"
+           />
+           <div class="social__subtitle">
+              Canal da comunidade The Isle Journal
+            </div>
+            <div class="social__content">
+              Compartilhe clips, relatos de sobrevivência e discussões sobre cada
+              atualização de Evrima. A redação organiza os principais destaques
+              para facilitar o acompanhamento do que efetivamente mudou no jogo.
+            </div></a
+         >
         <div class="item-with-image cssgrid-collection">
           <a class="cssgrid-collection__image" href="javascript:void(0)"
             ><img
               class="small__wide"
-              src="https://images.unsplash.com/photo-1495020689067-958852a7765e.jpg?auto=format&fit=crop&w=900&q=80"
+               src="/images/reporters.svg"
           /></a>
           <div class="cssgrid-collection__content">
             <h4>
               <a href="javascript:void(0)"
-                >Compromisso do Weazel News com Los Santos
-              </a>
+                >Compromisso do <%= publicationName %> com a comunidade Evrima
+               </a>
             </h4>
             <div class="multi-column-3">
               <p>
-                No Weazel News, levamos a sério a responsabilidade de
-                informar os cidadãos de Los Santos sobre os eventos que
-                moldam nossa comunidade. Valorizamos profundamente a
-                privacidade de nossos leitores e nos comprometemos a protegê-la
-                em todos os momentos. Nossa equipe de jornalistas altamente
-                capacitados se esforça para manter os mais altos padrões de
-                integridade e transparência em cada artigo que publicamos.
-                Acreditamos no poder da informação para empoderar as
-                pessoas e promover um diálogo construtivo em nossa cidade.
-                De notícias de última hora a reportagens investigativas
-                aprofundadas, nos esforçamos para oferecer uma cobertura
-                completa e precisa de todos os aspectos da vida em Los
-                Santos. Além disso, nos comprometemos a agir com imparcialidade e
-                objetividade em todas as nossas notícias, garantindo que nossos
-                leitores recebam uma perspectiva equilibrada e completa dos
-                acontecimentos.
+                No <%= publicationName %>, nossa missão é organizar a informação
+                mais relevante sobre The Isle: Evrima em um formato rápido e
+                claro. Cobrimos updates oficiais, patch notes, devblogs e
+                feedback da comunidade, destacando o que muda no dia a dia de
+                quem joga. Também mantemos um histórico editorial para facilitar
+                comparação entre versões e acompanhamento de tendências de
+                balanceamento ao longo dos ciclos de desenvolvimento.
               </p>
             </div>
           </div>
         </div>
         <div class="sidebar">
-          <h3 class="title--big">Ofertas da semana</h3>
+          <h3 class="title--big">Destaques da semana</h3>
           <a class="codepen-item pie" href="javascript:void(0)"
             ><img
               class="pie__image"
-               src="https://images.unsplash.com/photo-1536819114556-1e2d1d5d1f3f.jpg?auto=format&fit=crop&w=900&q=80"
+                src="/images/smoke-water.svg"
             />
-            <div class="pie__subtitle">OUTROS</div>
-            <div class="pie__content">
-              <h4>Smoke on the Water - Seu destino para cannabis medicinal!</h4>
+             <div class="pie__subtitle">DEVBLOG</div>
+             <div class="pie__content">
+                <h4>Prévia de recursos em desenvolvimento</h4>
+                <p>
+                  Acompanhe imagens e notas técnicas divulgadas pela equipe para
+                  entender o que deve chegar aos próximos builds de Evrima.
+                </p>
+              </div></a
+           ><a class="sidebar-item captcha" href="javascript:void(0)">
+             <h5>Status dos servidores oficiais</h5>
+             <p>
+               Consolidamos relatos de estabilidade, quedas e horários de maior
+               movimento para ajudar a comunidade a escolher melhores janelas de
+               jogo após cada atualização.
+             </p></a
+           ><a
+             class="sidebar-item slack-ui with-border"
+             href="javascript:void(0)"
+           >
+              <h5>Envie seu relatório de atualização</h5>
               <p>
-                Visite-nos hoje mesmo em qualquer uma de nossas unidades e descubra os benefícios da cannabis medicinal de qualidade premium na Smoke on the Water!
-              </p>
-            </div></a
-          ><a class="sidebar-item captcha" href="javascript:void(0)">
-            <h5>Escultura gigante de Bigfoot</h5>
-            <p>
-              Os rumores sobre a existência de Bigfoot ganharam vida quando um
-              grupo de excursionistas se deparou com uma misteriosa escultura
-              gigante escondida na densa floresta de Paleto. Embora alguns acreditem
-              que seja apenas uma brincadeira elaborada, outros sustentam que é um sinal
-              da presença real da criatura lendária.
-            </p></a
-          ><a
-            class="sidebar-item slack-ui with-border"
-            href="javascript:void(0)"
-          >
-            <h5>Promova seu negócio</h5>
-            <p>
-              Você tem um negócio em Los Santos e quer aumentar sua
-              visibilidade? Então este é o lugar para você! Nossa
-              plataforma oferece a oportunidade de promover seu negócio para
-              uma ampla audiência em toda a cidade. Venha aos nossos escritórios na
-              Palomino Avenue, Lindsay Circus e Calais Avenue em Little Seoul.
-            </p></a
+                Identificou uma mudança relevante sem cobertura? Envie para a
+                redação e avaliaremos a inclusão na próxima edição.
+              </p></a
           ><a class="workout" href="javascript:void(0)">
             <div class="workout__image">
               <img
-                src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d.jpg?auto=format&fit=crop&w=900&q=80"
+                 src="/images/movement.svg"
                 alt="Treino"
               />
             </div>
-            <div class="workout__blurb">EM BUSCA DA VERDADE ABSOLUTA</div>
-            <div class="workout__title">junte-se a este movimento!</div></a
-          >
+             <div class="workout__blurb">EVRIMA EM FOCO</div>
+              <div class="workout__title">acompanhe a próxima cobertura</div></a
+           >
         </div>
       </main>
     </div>

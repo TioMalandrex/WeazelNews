@@ -1,44 +1,45 @@
 {
-    "logoUrl": "https://i.imgur.com/xoF0wsf.png",
-    "edition": "#2",
+    "publicationName": "The Isle Journal",
+    "edition": "EVRIMA #1",
+    "lastVerifiedAt": "18/03/2026",
     "articles": [
         {
             "_comment": "",
             "id": 1,
-            "title": "Temporada de Caça em Blaine County!",
-            "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5.jpg?auto=format&fit=crop&w=1200&q=80",
-            "content1": "A emoção está no ar em Blaine County enquanto os moradores se preparam para a aguardada abertura da temporada de caça. Neste ano, o Departamento de Vida Selvagem anunciou uma temporada excepcionalmente longa e uma lista ampliada de presas, incluindo cervos, javalis, coiotes e muito mais.",
-            "content2": "Para aqueles que não participam da caça, esta temporada oferece uma oportunidade única de aproveitar a beleza natural de Blaine County e apoiar a tradição local. Não caçadores são incentivados a aproveitar trilhas cênicas, passeios de bicicleta e observação da vida selvagem em áreas designadas.",
-            "content3": "<em>Lembremos de caçar de forma responsável e respeitosa, mantendo sempre a segurança em mente. Que esta temporada traga boas lembranças e experiências para todos os que participam</em>, disse o Prefeito.",
-            "imageLegend": "Temporada de caça aberta em todo o condado de Blaine"
+            "title": "Patches de Evrima consolidados até 18/03/2026",
+            "imageUrl": "/images/article-1.svg",
+            "content1": "Após revisão dos patch notes de Evrima, a redação consolidou as alterações oficialmente publicadas até 18/03/2026, com ênfase em estabilidade de servidores, correções de colisão e consistência de combate.",
+            "content2": "A cobertura também reúne mudanças recorrentes em áudio direcional, movimentação e balanceamento entre espécies, priorizando efeitos práticos para partidas em servidores oficiais.",
+            "content3": "<em>Levantamento editorial atualizado em 18/03/2026 para apoiar comparação entre versões e avaliação de impacto no meta de jogo.</em>",
+            "imageLegend": "Resumo editorial de patches atualizado até 18/03/2026"
         },
         {
             "_comment": "",
             "id": 2,
-            "title": "Tensões entre gangues explodem em Chamberlain Hills",
-            "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df.jpg?auto=format&fit=crop&w=1200&q=80",
-            "content": "As ruas tranquilas de Chamberlain Hills explodiram em caos durante a noite enquanto tiros ecoavam pelo bairro. Fontes indicam que as tensões entre as gangues rivais, os Ballas e as Famílias, chegaram a um ponto crítico, resultando em um confronto violento que deixou vários feridos e prédios danificados. As autoridades pedem que os moradores permaneçam em suas casas e relatem qualquer atividade suspeita. O Departamento de Polícia de Los Santos aumentou as patrulhas na área para prevenir mais violência."
+            "title": "Notas de patch revisadas até 18/03/2026",
+            "imageUrl": "/images/article-2.svg",
+            "content": "As notas compiladas até 18/03/2026 registram ajustes de dano, revisão de recuperação após impacto, mudanças de sangramento e correções de registro em terrenos inclinados — pontos de maior relevância para o cenário PvP."
         },
         {
             "_comment": "",
             "id": 3,
-            "title": "50% DE DESCONTO NO RESORT DO CASSINO DIAMOND",
-            "imageUrl": "https://images.unsplash.com/photo-1517232115160-ff93364542dd.jpg?auto=format&fit=crop&w=1200&q=80"
+            "title": "Devblogs consolidados até 18/03/2026",
+            "imageUrl": "/images/article-3.svg"
         },
         {
             "_comment": "",
             "id": 4,
-            "title": "Avistamento de Homem Voador em Vinewood",
-            "content": "Testemunhas afirmam ter visto um homem voando sobre os arranha-céus de Vinewood usando o que pareciam mochilas propulsoras. As autoridades estão investigando o incidente enquanto os moradores especulam sobre a identidade do misterioso 'homem voador'. Foi incrível. <em>Eu estava caminhando pela calçada e de repente vi esse cara voando acima de mim, achei que estava alucinando...</em> - Testemunha Anônima.",
-            "imageUrl": "https://images.unsplash.com/photo-1508615070457-7baeba4003ab.jpg?auto=format&fit=crop&w=1200&q=80",
-            "imageLegend": "Fotografia tirada por uma testemunha anônima."
+            "title": "Análise: impacto das mudanças no sistema de fome",
+            "content": "Com as alterações recentes, jogadores carnívoros terão menos janelas de segurança em rotações longas, enquanto herbívoros recebem incentivos para migrar entre pontos de alimentação. A expectativa é aumentar encontros orgânicos entre espécies e reduzir tempos mortos em mapas lotados.",
+            "imageUrl": "/images/article-4.svg",
+            "imageLegend": "A nova economia de recursos muda o ritmo de sobrevivência."
         },
         {
             "_comment": "",
             "id": 5,
-            "title": "Helicóptero desaparecido no Monte Chiliad",
-            "content": "Autoridades relatam o misterioso desaparecimento de um helicóptero privado que sobrevoava o Monte Chiliad. Embora uma equipe de busca e resgate tenha sido mobilizada, não foram encontrados vestígios da aeronave nem de seus ocupantes.",
-            "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b.jpg?auto=format&fit=crop&w=1200&q=80"
+            "title": "Panorama de devblogs atualizado até 18/03/2026",
+            "content": "O panorama de devblogs atualizado até 18/03/2026 reúne prévias de animações, melhorias de IA e prioridades de rede comunicadas pela equipe para os próximos ciclos de desenvolvimento.",
+            "imageUrl": "/images/article-5.svg"
         }
     ]
 }

@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Equipe de repórteres do Weazel News">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8b6a2b"/><stop offset="100%" stop-color="#3b2c15"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Paisagem pré-histórica de Evrima">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3f6843"/><stop offset="100%" stop-color="#1b2f20"/></linearGradient></defs>
   <rect width="900" height="900" fill="url(#g)"/>
-  <text x="50" y="460" fill="#fff3d8" font-size="56" font-family="Arial, sans-serif">Equipe Weazel News</text>
+  <text x="70" y="340" fill="#edffe9" font-size="140" font-family="Arial, sans-serif">🌿🦕</text>
+  <text x="50" y="500" fill="#edffe9" font-size="56" font-family="Arial, sans-serif">Paisagem de Evrima</text>
 </svg>

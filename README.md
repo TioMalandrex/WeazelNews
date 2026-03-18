@@ -1,20 +1,16 @@
-![Weazel News Logo](https://static.wikia.nocookie.net/sanpedia/images/2/2d/WEAZEL_NEWS_Logo.png/revision/latest?cb=20230130041135&path-prefix=fr)
+# The Isle Journal (Evrima)
 
-# Weazel News Interativo para Servidor RP de FiveM
-
-Este projeto é uma aplicação web interativa projetada para simular uma interface do Weazel News para uso dentro de um servidor RP (Roleplay) de FiveM. Ele fornece uma plataforma para os jogadores navegarem por artigos de notícias, assistirem a vídeos e interagirem com vários elementos do site de notícias.
+Este projeto é uma aplicação web em formato de jornal para publicar informações sobre **The Isle: Evrima**, com foco em atualizações, patch notes e devblogs.
 
 ## Funcionalidades:
 
-- **Conteúdo Dinâmico**: Exibe artigos de notícias, manchetes e vídeos atualizados dinamicamente para oferecer uma experiência de notícias realista aos jogadores.
+- **Conteúdo Dinâmico**: Exibe artigos e manchetes com os principais pontos de updates e patch notes do Evrima.
 
-- **Elementos Interativos**: Implementa elementos interativos como manchetes clicáveis, players de vídeo e seções de comentários para engajar os jogadores com o conteúdo de notícias.
+- **Elementos Interativos**: Mantém uma interface editorial com blocos de destaque para leitura rápida.
 
-- **Opções de Personalização**: Permite que administradores do servidor personalizem facilmente o conteúdo, layout e identidade visual do site Weazel News para combinar com o tema do servidor RP.
+- **Opções de Personalização**: Permite personalizar facilmente o conteúdo, layout e identidade visual do jornal.
 
-- **Atualizações em Tempo Real**: Utiliza tecnologia WebSocket ou polling AJAX para entregar atualizações em tempo real sobre novos artigos, notícias de última hora e eventos do servidor diretamente no site de notícias.
-
-- **Design Responsivo**: Garante que o site de notícias seja responsivo e amigável para dispositivos móveis, permitindo que jogadores o acessem de forma fluida em vários dispositivos e tamanhos de tela.
+- **Design Responsivo**: Garante que o jornal seja amigável para diferentes tamanhos de tela.
 
 ## Uso:
 
@@ -46,4 +42,4 @@ As imagens usadas neste projeto foram geradas com IA e pertencem ao proprietári
 Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ## Preview:
-![Weazel News Preview](https://i.imgur.com/OebYhD7.png)
+![The Isle Journal Preview](https://github.com/user-attachments/assets/590c780d-8db9-43ce-b3ae-82b2abe287fe)
