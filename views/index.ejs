@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,13 +19,13 @@
       <main>
         <% const article = articles.find(article => article.id === desiredArticleId); %>
         <div class="main__logo">
-          <img src="<%= logoUrl %>" alt="Main Logo" />
+          <img src="<%= logoUrl %>" alt="Logo principal" />
         </div>
         <aside>
           <div>
-            <div class="issue">Edición  <%- edition %></div>
+            <div class="issue">Edição  <%- edition %></div>
             <div class="class-date"><span id="class-date"></span></div>
-            <div class="edition">Dando las <b>VERDADERAS</b> noticias</div>
+            <div class="edition">Trazendo as <b>VERDADEIRAS</b> notícias</div>
           </div>
         </aside>
         <h2 class="title--large main-title">
@@ -45,7 +45,7 @@
         <a class="terrarium" href="javascript:void(0)">
           <figure>
             <article>
-                <img src="<%= article.imageUrl %>" alt="<%= article.title %> Image">
+                <img src="<%= article.imageUrl %>" alt="Imagem de <%= article.title %>">
             </article>
             <figcaption>
               <label for=""><%- article.imageLegend %></label>
@@ -76,24 +76,24 @@
               src="<%= articles[2].imageUrl %>"
             /></div></a
         ><a class="item-with-image pasta with-border" href="javascript:void(0)">
-          <h4>Vacas Escapan de la Granja</h4>
+          <h4>Vacas escapam da fazenda</h4>
           <p>
-            Una manada de vacas escapó de una granja cercana y decidió hacer una
-            visita espontánea al campo de golf local. Los golfistas se
-            sorprendieron al ver a las vacas pastando pacíficamente en el césped
-            verde mientras intentaban jugar.
+            Um rebanho de vacas escapou de uma fazenda próxima e decidiu fazer uma
+            visita espontânea ao campo de golfe local. Os golfistas ficaram
+            surpresos ao ver as vacas pastando pacificamente no gramado verde
+            enquanto tentavam jogar.
           </p></a
         ><a
           class="item-with-image magazine with-border"
           href="javascript:void(0)"
         >
-          <h4>Torneo de Botes en Lago Zancudo</h4>
+          <h4>Torneio de barcos no Lago Zancudo</h4>
           <p>
-            Entusiastas de la velocidad acuática se reunieron en el Lago Zancudo
-            para participar en un emocionante torneo de carreras de botes. Los
-            competidores demostraron sus habilidades navegando a toda velocidad
-            por las aguas turbulentas, mientras los espectadores animaban desde
-            la orilla.
+            Entusiastas da velocidade aquática se reuniram no Lago Zancudo
+            para participar de um emocionante torneio de corrida de barcos. Os
+            competidores demonstraram suas habilidades navegando em alta velocidade
+            por águas turbulentas, enquanto os espectadores torciam da
+            margem.
           </p></a
         ><a class="item-with-image style" href="javascript:void(0)">
           <h4><%- articles[3].title %></h4>
@@ -118,96 +118,96 @@
         ><a class="social" href="javascript:void(0)"
           ><img
             class="social__image"
-            src="https://media.discordapp.net/attachments/1204830926434078750/1205751061844074546/mundstock_realistic_and_detailed_cartoon_style_uncle_sam_dresse_adb12e23-b1be-4c6c-a615-fcb221754697.png?ex=65d9822e&is=65c70d2e&hm=1773fb4a4a73207b4141e6363c6a5022a7fa35632aceff558a2dd3f67174ff3b&=&format=webp&quality=lossless&width=778&height=445"
+              src="https://images.unsplash.com/photo-1557081998-05f784dcfd4c.jpg?auto=format&fit=crop&w=900&q=80"
           />
           <div class="social__subtitle">
-            Únete a la LSDP y Sirve a Los Santos
+            Junte-se à LSDP e sirva Los Santos
           </div>
           <div class="social__content">
-            La Ciudad necesita héroes comprometidos que estén dispuestos a
-            proteger y servir. Únete a la Los Santos Police Department (LSDP) y
-            conviértete en un guardián de la paz en nuestras calles. ¡Tu
-            comunidad te necesita! Enlistate hoy mismo y haz una diferencia.
+            A cidade precisa de heróis comprometidos que estejam dispostos a
+            proteger e servir. Junte-se ao Los Santos Police Department (LSDP) e
+            torne-se um guardião da paz em nossas ruas. Sua comunidade precisa de você!
+            Aliste-se hoje mesmo e faça a diferença.
           </div></a
         >
         <div class="item-with-image cssgrid-collection">
           <a class="cssgrid-collection__image" href="javascript:void(0)"
             ><img
               class="small__wide"
-              src="https://media.discordapp.net/attachments/1204830926434078750/1205755712307732540/mundstock_realistic_and_detailed_cartoon_style_a_group_of_repor_3f2cdd94-477b-4340-8dd4-331c81f4594c.png?ex=65d98683&is=65c71183&hm=2f512c24333821985f34fcffeec398d2117cb2cb3ae759f9588da8e166a3608d&=&format=webp&quality=lossless&width=531&height=531"
+              src="https://images.unsplash.com/photo-1495020689067-958852a7765e.jpg?auto=format&fit=crop&w=900&q=80"
           /></a>
           <div class="cssgrid-collection__content">
             <h4>
               <a href="javascript:void(0)"
-                >Compromiso de Weazel News con Los Santos
+                >Compromisso do Weazel News com Los Santos
               </a>
             </h4>
             <div class="multi-column-3">
               <p>
-                En Weazel News, nos tomamos en serio la responsabilidad de
-                informar a los ciudadanos de Los Santos sobre los eventos que
-                dan forma a nuestra comunidad. Valoramos profundamente la
-                privacidad de nuestros lectores y nos comprometemos a protegerla
-                en todo momento. Nuestro equipo de periodistas altamente
-                capacitados se esfuerza por mantener los más altos estándares de
-                integridad y transparencia en cada artículo que publicamos.
-                Creemos en el poder de la información para empoderar a las
-                personas y promover un diálogo constructivo en nuestra ciudad.
-                Desde noticias de última hora hasta reportajes de investigación
-                exhaustivos, nos esforzamos por proporcionar una cobertura
-                completa y precisa de todos los aspectos de la vida en Los
-                Santos. Además, nos comprometemos a actuar con imparcialidad y
-                objetividad en todas nuestras noticias, asegurando que nuestros
-                lectores reciban una perspectiva equilibrada y completa de los
-                acontecimientos.
+                No Weazel News, levamos a sério a responsabilidade de
+                informar os cidadãos de Los Santos sobre os eventos que
+                moldam nossa comunidade. Valorizamos profundamente a
+                privacidade de nossos leitores e nos comprometemos a protegê-la
+                em todos os momentos. Nossa equipe de jornalistas altamente
+                capacitados se esforça para manter os mais altos padrões de
+                integridade e transparência em cada artigo que publicamos.
+                Acreditamos no poder da informação para empoderar as
+                pessoas e promover um diálogo construtivo em nossa cidade.
+                De notícias de última hora a reportagens investigativas
+                aprofundadas, nos esforçamos para oferecer uma cobertura
+                completa e precisa de todos os aspectos da vida em Los
+                Santos. Além disso, nos comprometemos a agir com imparcialidade e
+                objetividade em todas as nossas notícias, garantindo que nossos
+                leitores recebam uma perspectiva equilibrada e completa dos
+                acontecimentos.
               </p>
             </div>
           </div>
         </div>
         <div class="sidebar">
-          <h3 class="title--big">Ofertas de la Semana</h3>
+          <h3 class="title--big">Ofertas da semana</h3>
           <a class="codepen-item pie" href="javascript:void(0)"
             ><img
               class="pie__image"
-              src="https://media.discordapp.net/attachments/1204830926434078750/1205733337952550964/mundstock_realistic_and_detailed_cartoon_style_a_hippie_holding_499ab277-6fb2-49a6-8af9-f8d8210eea07.png?ex=65d971ad&is=65c6fcad&hm=6f1f77f5414f5cac7f21902c3dc0d51cce3561c227bf716d41f06a8be812b6c1&=&format=webp&quality=lossless&width=445&height=445"
+               src="https://images.unsplash.com/photo-1536819114556-1e2d1d5d1f3f.jpg?auto=format&fit=crop&w=900&q=80"
             />
-            <div class="pie__subtitle">OTROS</div>
+            <div class="pie__subtitle">OUTROS</div>
             <div class="pie__content">
-              <h4>¡Smoke on the Water - Tu Destino para Cannabis Medicinal!</h4>
+              <h4>Smoke on the Water - Seu destino para cannabis medicinal!</h4>
               <p>
-                ¡Visítanos hoy mismo en cualquiera de nuestras sucursales y descubre los beneficios del cannabis medicinal de calidad premium en Smoke on the Water!
+                Visite-nos hoje mesmo em qualquer uma de nossas unidades e descubra os benefícios da cannabis medicinal de qualidade premium na Smoke on the Water!
               </p>
             </div></a
           ><a class="sidebar-item captcha" href="javascript:void(0)">
-            <h5>Escultura Gigante de Bigfoot</h5>
+            <h5>Escultura gigante de Bigfoot</h5>
             <p>
-              Los rumores sobre la existencia de Bigfoot cobraron vida cuando un
-              grupo de excursionistas tropezó con una misteriosa escultura
-              gigante oculta en el denso bosque de Paleto. Aunque algunos creen
-              que es solo una broma elaborada, otros sostienen que es una señal
-              de la presencia real de la legendaria criatura.
+              Os rumores sobre a existência de Bigfoot ganharam vida quando um
+              grupo de excursionistas se deparou com uma misteriosa escultura
+              gigante escondida na densa floresta de Paleto. Embora alguns acreditem
+              que seja apenas uma brincadeira elaborada, outros sustentam que é um sinal
+              da presença real da criatura lendária.
             </p></a
           ><a
             class="sidebar-item slack-ui with-border"
             href="javascript:void(0)"
           >
-            <h5>Promociona tu Negocio</h5>
+            <h5>Promova seu negócio</h5>
             <p>
-              ¿Tienes un negocio en Los Santos y quieres aumentar tu
-              visibilidad? ¡Entonces este es el lugar para ti! Nuestra
-              plataforma te ofrece la oportunidad de promocionar tu negocio ante
-              una amplia audiencia en toda la ciudad. Ven a nuestras oficinas en
-              Palomino Avenue, Lindsay Circus y Calais Avenue en Little Seoul.
+              Você tem um negócio em Los Santos e quer aumentar sua
+              visibilidade? Então este é o lugar para você! Nossa
+              plataforma oferece a oportunidade de promover seu negócio para
+              uma ampla audiência em toda a cidade. Venha aos nossos escritórios na
+              Palomino Avenue, Lindsay Circus e Calais Avenue em Little Seoul.
             </p></a
           ><a class="workout" href="javascript:void(0)">
             <div class="workout__image">
               <img
-                src="https://media.discordapp.net/attachments/1204830926434078750/1205744662980206613/mundstock_realistic_and_detailed_cartoon_style_a_cult_inside_a__ab42d509-1951-424d-9922-3ac0f4aac9ed.png?ex=65d97c39&is=65c70739&hm=72e174aae4a1aa745523076b1f3e008bc89ceca77faec2aa0738f81344201641&=&format=webp&quality=lossless&width=445&height=445"
-                alt="Workout"
+                src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d.jpg?auto=format&fit=crop&w=900&q=80"
+                alt="Treino"
               />
             </div>
-            <div class="workout__blurb">EN POS DE LA VERDAD ABSOLUTA</div>
-            <div class="workout__title">únete a este movimiento!</div></a
+            <div class="workout__blurb">EM BUSCA DA VERDADE ABSOLUTA</div>
+            <div class="workout__title">junte-se a este movimento!</div></a
           >
         </div>
       </main>

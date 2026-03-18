@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Avistamento em Vinewood">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#305271"/><stop offset="100%" stop-color="#111b2d"/></linearGradient></defs>
+  <rect width="900" height="900" fill="url(#g)"/>
+  <text x="55" y="450" fill="#e9f5ff" font-size="64" font-family="Arial, sans-serif">Avistamento em Vinewood</text>
+</svg>

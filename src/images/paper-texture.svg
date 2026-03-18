@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Textura de papel">
+  <rect width="600" height="600" fill="#f3f0e8"/>
+  <g fill="#e8e2d5" opacity="0.55">
+    <circle cx="80" cy="90" r="18"/><circle cx="220" cy="140" r="14"/><circle cx="330" cy="80" r="12"/>
+    <circle cx="470" cy="160" r="17"/><circle cx="120" cy="280" r="16"/><circle cx="290" cy="250" r="15"/>
+    <circle cx="430" cy="300" r="14"/><circle cx="520" cy="420" r="19"/><circle cx="180" cy="480" r="17"/>
+    <circle cx="340" cy="500" r="13"/><circle cx="70" cy="390" r="11"/>
+  </g>
+</svg>
