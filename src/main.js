@@ -2,18 +2,18 @@ const currentDate = new Date();
 
 const getMonthName = (monthIndex) => {
   const months = [
-    "ENE",
-    "FEB",
+    "JAN",
+    "FEV",
     "MAR",
     "ABR",
-    "MAY",
+    "MAI",
     "JUN",
     "JUL",
     "AGO",
-    "SEP",
-    "OCT",
+    "SET",
+    "OUT",
     "NOV",
-    "DIC",
+    "DEZ",
   ];
   return months[monthIndex];
 };
@@ -21,11 +21,11 @@ const getMonthName = (monthIndex) => {
 const getDayName = (dayIndex) => {
   const days = [
     "DOMINGO",
-    "LUNES",
-    "MARTES",
-    "MIÉRCOLES",
-    "JUEVES",
-    "VIERNES",
+    "SEGUNDA",
+    "TERÇA",
+    "QUARTA",
+    "QUINTA",
+    "SEXTA",
     "SÁBADO",
   ];
   return days[dayIndex];

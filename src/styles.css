@@ -48,21 +48,21 @@ h1 {
 }
 
 .main__logo {
-  grid-column: 3; /* Place the logo as the third item in the grid */
-  display: flex; /* Use flexbox for centering */
-  justify-content: center; /* Center horizontally */
-  align-items: center; /* Center vertically */
-  margin-bottom: 2rem; /* Add margin to space it from other elements */
-  height: 50px; /* Adjust the height of the logo container */
+  grid-column: 3; /* Posiciona o logo como o terceiro item no grid */
+  display: flex; /* Usa flexbox para centralização */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+  margin-bottom: 2rem; /* Adiciona margem para separar de outros elementos */
+  height: 50px; /* Ajusta a altura do contêiner do logo */
 }
 
 .main__logo img {
   position: relative;
   left: 20px;
-  max-width: 560%; /* Make the image twice as wide */
-  max-height: 650%; /* Make the image twice as tall */
-  width: auto; /* Maintain aspect ratio */
-  height: auto; /* Maintain aspect ratio */
+  max-width: 560%; /* Deixa a imagem duas vezes mais larga */
+  max-height: 650%; /* Deixa a imagem duas vezes mais alta */
+  width: auto; /* Mantém a proporção */
+  height: auto; /* Mantém a proporção */
   border: none !important;
 }
 
